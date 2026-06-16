@@ -1,0 +1,14 @@
+{
+    "rsi_compra": 25.0,
+    "rsi_venda": 75.0,
+    "take_profit": 0.5,
+    "stop_loss": -0.3,
+    "entrada": 50.0,
+    "cooldown": 10.0,
+    "max_operacoes": 3,
+    "trailing_stop": 0.2,
+    "meta_diaria": 3.0,
+    "auto": false,
+    "estrategia": "SCALP",
+    "perfil": "CONSERVADOR"
+}

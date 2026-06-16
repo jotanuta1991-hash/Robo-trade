@@ -1,0 +1,17 @@
+{
+    "preco": 66033.99,
+    "saldo": 0.0,
+    "btc": 0.0,
+    "total": 0.0,
+    "lucro_total": 0.0,
+    "saldo_inicial_real": 0.0,
+    "taxa_compra_usdt": 0.0,
+    "api_real_conectada": true,
+    "rsi": 16.74,
+    "ema9": 66043.07074931424,
+    "ema21": 66066.98597748193,
+    "ema200": 0,
+    "auto": false,
+    "estrategia": "SCALP",
+    "perfil": "CONSERVADOR"
+}
